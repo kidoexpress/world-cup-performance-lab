@@ -1,0 +1,8 @@
+source,category,url,use_case,license_note
+FIFA/Coca-Cola Men's World Ranking,Official ranking,https://inside.fifa.com/en/fifa-world-ranking/men?dateId=id31,"Ranking points and ranking history","Use as referenced source; respect FIFA terms"
+FIFA 2026 qualified teams,Official tournament,https://www.fifa.com/en/articles/world-cup-2026-who-has-qualified,"Qualified nations and confederation slots","Use as referenced source; respect FIFA terms"
+FIFA 2026 fixtures and format,Official tournament,https://www.fifa.com/en/tournaments/mens/worldcup/canadamexicousa2026/articles/fifa-world-cup-2026-hosts-cities-dates-usa-mexico-canada,"Tournament format and schedule context","Use as referenced source; respect FIFA terms"
+StatsBomb Open Data,Event data,https://github.com/statsbomb/open-data,"Historical events, lineups and xG-style modeling","Free for research with attribution requirements"
+football-data.org,API,https://www.football-data.org/documentation/api,"Fixtures, teams, squads, scores and standings","Token/API terms apply"
+FBref / Stathead,Club player stats,https://fbref.com/,"Club performance, per-90 stats and scouting reports","Check scraping and reuse terms before publication"
+Transfermarkt,Player metadata,https://www.transfermarkt.com/,"Player photos, clubs, market and squad context","Check image/data reuse terms before publication"

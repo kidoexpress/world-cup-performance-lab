@@ -1,0 +1,155 @@
+player,team,position,club,role,age,matches_last_5,minutes_last_5,rating_last_5,goals_last_5,assists_last_5,shots_last_5,key_passes_last_5,tackles_last_5,interceptions_last_5,fitness_score,status,status_detail,club_starter,projected_minutes,starting_priority
+Alisson,Brazil,GK,Liverpool,Sweeper keeper,33,5,450,7.2,0,0,0,1,0,2,91,Fit,Clear starter,1,90,95
+Marquinhos,Brazil,DF,Paris Saint-Germain,Defensive leader,32,5,430,7.0,0,0,2,3,8,9,89,Fit,Clear starter,1,86,91
+Gabriel Magalhaes,Brazil,DF,Arsenal,Stopper,28,5,450,7.3,1,0,4,2,9,8,92,Fit,Clear starter,1,88,92
+Eder Militao,Brazil,DF,Real Madrid,Recovery defender,28,4,320,6.8,0,0,2,1,7,6,84,Managing load,Returning to full rhythm,1,68,82
+Danilo,Brazil,DF,Flamengo,Inverted fullback,34,4,300,6.7,0,1,2,5,8,5,82,Fit,Veteran option,1,66,78
+Bruno Guimaraes,Brazil,MF,Newcastle United,Deep playmaker,28,5,410,7.5,1,1,6,8,14,9,92,Fit,Clear starter,1,84,92
+Lucas Paqueta,Brazil,MF,West Ham United,Connector,28,5,360,7.0,1,2,7,11,8,5,87,Fit,High creative load,1,76,87
+Casemiro,Brazil,MF,Manchester United,Ball winner,34,4,310,6.6,0,0,4,5,15,8,81,Managing load,Minutes monitored,1,62,76
+Vinicius Jr,Brazil,FW,Real Madrid,Left winger,25,5,395,7.8,3,2,18,9,2,1,91,Fit,Primary outlet,1,78,94
+Rodrygo,Brazil,FW,Real Madrid,Inside forward,25,5,360,7.4,2,3,14,11,3,1,88,Fit,Flexible starter,1,72,89
+Raphinha,Brazil,FW,Barcelona,Right winger,29,5,385,7.3,3,2,16,10,5,2,90,Fit,Pressing winger,1,76,88
+Ederson,Brazil,GK,Manchester City,Distribution keeper,32,4,360,7.0,0,0,0,1,0,1,88,Fit,Rotation keeper,1,72,78
+Endrick,Brazil,FW,Real Madrid,Penalty-box forward,19,4,190,6.9,2,0,9,3,1,0,84,Fit,Impact substitute,0,35,70
+Emiliano Martinez,Argentina,GK,Aston Villa,Shot stopper,33,5,450,7.4,0,0,0,0,0,1,91,Fit,Clear starter,1,90,95
+Cristian Romero,Argentina,DF,Tottenham Hotspur,Aggressive center back,28,5,430,7.2,1,0,3,2,10,7,89,Fit,Clear starter,1,86,92
+Nicolas Otamendi,Argentina,DF,Benfica,Box defender,38,4,340,6.8,0,0,2,1,8,8,80,Managing load,Veteran minutes managed,1,68,80
+Nahuel Molina,Argentina,DF,Atletico Madrid,Wingback,28,5,380,6.9,0,2,4,8,9,5,86,Fit,Right flank runner,1,76,86
+Nicolas Tagliafico,Argentina,DF,Lyon,Defensive fullback,33,4,320,6.7,0,1,2,5,10,6,84,Fit,Stable option,1,66,81
+Alexis Mac Allister,Argentina,MF,Liverpool,Controller,27,5,400,7.4,1,2,8,12,11,7,89,Fit,Clear starter,1,82,92
+Rodrigo De Paul,Argentina,MF,Atletico Madrid,Pressing midfielder,32,5,390,7.1,0,2,6,10,13,6,87,Fit,High work rate,1,78,88
+Enzo Fernandez,Argentina,MF,Chelsea,Progressive passer,25,5,370,7.0,1,1,7,9,10,7,86,Fit,Tempo builder,1,76,86
+Lionel Messi,Argentina,FW,Inter Miami,Free creator,38,5,330,7.9,4,3,17,15,1,0,86,Managing load,Minutes carefully managed,1,70,90
+Lautaro Martinez,Argentina,FW,Inter Milan,Central striker,28,5,385,7.7,5,1,20,6,2,1,90,Fit,Clear starter,1,76,91
+Julian Alvarez,Argentina,FW,Atletico Madrid,Pressing forward,26,5,360,7.2,2,2,13,8,5,2,88,Fit,Flexible forward,1,72,87
+Angel Di Maria,Argentina,FW,Rosario Central,Wide creator,38,4,250,7.1,1,3,8,12,2,1,78,Doubtful,Fitness check needed,0,38,68
+Mike Maignan,France,GK,AC Milan,Shot stopper,30,5,450,7.3,0,0,0,0,0,1,90,Fit,Clear starter,1,90,95
+William Saliba,France,DF,Arsenal,Ball-playing center back,25,5,450,7.5,0,0,1,3,8,10,93,Fit,Clear starter,1,88,94
+Ibrahima Konate,France,DF,Liverpool,Recovery defender,27,4,330,7.0,0,0,2,2,7,7,86,Fit,Physical matchup option,1,70,84
+Jules Kounde,France,DF,Barcelona,Right back,27,5,400,7.1,0,1,2,6,10,6,89,Fit,Clear starter,1,82,88
+Theo Hernandez,France,DF,AC Milan,Attacking fullback,28,5,390,7.2,1,2,8,10,7,4,88,Fit,Left-side outlet,1,80,89
+Aurelien Tchouameni,France,MF,Real Madrid,Holding midfielder,26,5,390,7.2,1,0,5,7,16,10,90,Fit,Clear starter,1,80,90
+Eduardo Camavinga,France,MF,Real Madrid,Ball carrier,23,5,360,7.1,0,2,5,10,13,8,88,Fit,Press resistant,1,74,86
+Antoine Griezmann,France,MF,Atletico Madrid,Chance creator,35,5,370,7.6,2,4,10,17,7,4,87,Fit,Set-piece hub,1,74,90
+Kylian Mbappe,France,FW,Real Madrid,Left forward,27,5,420,8.1,6,2,23,10,1,0,94,Fit,Primary outlet,1,85,97
+Ousmane Dembele,France,FW,Paris Saint-Germain,Wide dribbler,29,5,360,7.3,2,3,15,13,3,1,88,Fit,Isolation winger,1,72,87
+Marcus Thuram,France,FW,Inter Milan,Central forward,28,5,350,7.0,3,1,14,6,4,2,87,Fit,Line runner,1,70,84
+Randal Kolo Muani,France,FW,Paris Saint-Germain,Direct forward,27,4,260,6.8,1,1,9,4,3,1,83,Fit,Impact option,0,42,70
+Unai Simon,Spain,GK,Athletic Club,Shot stopper,28,5,450,7.1,0,0,0,0,0,1,89,Fit,Clear starter,1,90,94
+Dani Carvajal,Spain,DF,Real Madrid,Right back,34,4,300,6.9,0,1,3,6,8,4,80,Managing load,Veteran minutes managed,1,62,78
+Aymeric Laporte,Spain,DF,Al Nassr,Left center back,31,5,420,7.1,1,0,3,2,7,8,87,Fit,Build-up defender,1,82,86
+Robin Le Normand,Spain,DF,Atletico Madrid,Stopper,29,5,410,7.0,0,0,2,1,9,8,88,Fit,Defensive balance,1,80,85
+Alejandro Balde,Spain,DF,Barcelona,Attacking fullback,22,4,290,6.8,0,1,3,7,7,4,82,Fit,High pace option,1,62,76
+Rodri,Spain,MF,Manchester City,Holding midfielder,30,5,390,7.7,1,1,6,9,18,11,91,Fit,System anchor,1,82,96
+Pedri,Spain,MF,Barcelona,Interior creator,23,5,310,7.3,1,3,7,13,8,5,84,Managing load,Minutes monitored,1,68,84
+Gavi,Spain,MF,Barcelona,Pressing interior,21,4,280,7.0,1,1,6,8,14,6,80,Doubtful,Match fitness watch,0,45,72
+Lamine Yamal,Spain,FW,Barcelona,Right winger,18,5,360,7.8,3,4,16,14,4,2,89,Fit,Primary creator,1,75,92
+Nico Williams,Spain,FW,Athletic Club,Left winger,23,5,350,7.4,2,3,15,12,5,2,88,Fit,Transition threat,1,72,88
+Alvaro Morata,Spain,FW,AC Milan,Central striker,33,5,330,7.0,3,1,14,5,3,1,85,Fit,Box presence,1,68,82
+Mikel Oyarzabal,Spain,FW,Real Sociedad,Inside forward,29,4,270,6.9,2,1,9,6,4,2,84,Fit,Rotation scorer,1,48,72
+Jordan Pickford,England,GK,Everton,Shot stopper,32,5,450,7.2,0,0,0,1,0,1,90,Fit,Clear starter,1,90,93
+John Stones,England,DF,Manchester City,Hybrid center back,32,4,300,6.9,0,1,2,5,7,5,82,Managing load,Minutes monitored,1,64,80
+Marc Guehi,England,DF,Crystal Palace,Center back,25,5,420,7.1,0,0,1,2,9,8,88,Fit,Defensive balance,1,82,86
+Kyle Walker,England,DF,Manchester City,Recovery right back,36,4,310,6.8,0,0,1,4,8,5,81,Fit,Veteran pace cover,1,66,79
+Luke Shaw,England,DF,Manchester United,Left back,30,3,210,6.6,0,1,1,5,5,3,76,Doubtful,Fitness check needed,0,40,66
+Declan Rice,England,MF,Arsenal,Holding midfielder,27,5,430,7.6,1,1,7,9,16,9,92,Fit,Clear starter,1,86,94
+Jude Bellingham,England,MF,Real Madrid,Advanced midfielder,22,5,420,8.0,3,3,15,13,10,5,93,Fit,Primary creator,1,85,97
+Phil Foden,England,MF,Manchester City,Half-space creator,25,5,380,7.5,2,3,13,14,6,3,89,Fit,Between-lines option,1,78,89
+Harry Kane,England,FW,Bayern Munich,Central striker,32,5,410,7.9,5,1,19,7,1,0,92,Fit,Clear starter,1,83,96
+Bukayo Saka,England,FW,Arsenal,Right winger,24,5,360,7.4,2,4,13,12,5,2,88,Fit,Right-side outlet,1,74,90
+Marcus Rashford,England,FW,Aston Villa,Left forward,28,4,260,6.8,1,1,10,5,3,1,82,Fit,Transition option,1,48,72
+Cole Palmer,England,FW,Chelsea,Creator forward,23,5,340,7.6,3,3,14,13,4,2,88,Fit,High form challenger,1,70,86
+Diogo Costa,Portugal,GK,Porto,Sweeper keeper,26,5,450,7.2,0,0,0,0,0,1,90,Fit,Clear starter,1,90,94
+Ruben Dias,Portugal,DF,Manchester City,Defensive leader,28,5,440,7.3,0,0,2,2,8,10,91,Fit,Clear starter,1,88,93
+Antonio Silva,Portugal,DF,Benfica,Ball-playing center back,22,5,410,7.0,0,0,1,2,7,8,87,Fit,Build-up defender,1,80,84
+Joao Cancelo,Portugal,DF,Al Hilal,Attacking fullback,32,5,390,7.2,1,2,7,11,6,4,86,Fit,Creative fullback,1,78,87
+Nuno Mendes,Portugal,DF,Paris Saint-Germain,Left back,23,4,300,7.0,0,1,3,8,7,5,82,Managing load,Minutes monitored,1,62,79
+Joao Palhinha,Portugal,MF,Bayern Munich,Ball winner,30,5,380,7.1,0,0,4,4,20,11,88,Fit,Defensive screen,1,76,86
+Bruno Fernandes,Portugal,MF,Manchester United,Chance creator,31,5,420,7.8,2,5,14,18,9,5,92,Fit,Primary creator,1,84,95
+Bernardo Silva,Portugal,MF,Manchester City,Controller,31,5,380,7.5,1,4,8,16,7,4,89,Fit,Tempo controller,1,78,91
+Cristiano Ronaldo,Portugal,FW,Al Nassr,Box striker,41,5,300,7.2,4,1,18,5,1,0,83,Managing load,Minutes carefully managed,1,62,82
+Rafael Leao,Portugal,FW,AC Milan,Left winger,26,5,350,7.3,2,2,16,8,3,1,87,Fit,Transition threat,1,72,88
+Pedro Neto,Portugal,FW,Chelsea,Right winger,26,4,260,6.9,1,2,9,8,4,2,80,Doubtful,Fitness watch,0,44,70
+Goncalo Ramos,Portugal,FW,Paris Saint-Germain,Central striker,25,4,280,7.0,3,0,12,4,2,1,85,Fit,Alternative number nine,1,52,76
+Manuel Neuer,Germany,GK,Bayern Munich,Sweeper keeper,40,4,360,7.0,0,0,0,0,0,1,82,Managing load,Veteran minutes managed,1,72,84
+Antonio Rudiger,Germany,DF,Real Madrid,Aggressive center back,33,5,440,7.3,0,0,2,2,10,9,90,Fit,Defensive leader,1,88,93
+Jonathan Tah,Germany,DF,Bayern Munich,Center back,30,5,420,7.1,1,0,3,1,8,8,88,Fit,Aerial defender,1,84,88
+Joshua Kimmich,Germany,DF,Bayern Munich,Inverted fullback,31,5,410,7.4,0,3,5,14,10,6,89,Fit,Build-up hub,1,82,91
+David Raum,Germany,DF,RB Leipzig,Attacking fullback,28,5,370,7.0,0,2,4,10,8,4,86,Fit,Crossing outlet,1,74,84
+Toni Kroos,Germany,MF,Real Madrid,Deep playmaker,36,4,310,7.5,0,2,4,13,6,5,78,Managing load,Scenario dependent,0,52,74
+Ilkay Gundogan,Germany,MF,Manchester City,Controller,35,5,360,7.2,1,2,7,11,8,5,84,Fit,Veteran controller,1,72,84
+Florian Wirtz,Germany,MF,Bayer Leverkusen,Advanced creator,23,5,395,7.8,2,5,11,19,6,4,91,Fit,Primary creator,1,80,94
+Jamal Musiala,Germany,MF,Bayern Munich,Dribbler,23,5,365,7.7,3,3,13,15,5,3,90,Fit,Between-lines threat,1,76,93
+Kai Havertz,Germany,FW,Arsenal,False nine,27,5,340,7.1,2,2,12,7,4,2,86,Fit,Flexible forward,1,70,84
+Serge Gnabry,Germany,FW,Bayern Munich,Wide forward,30,4,250,6.8,1,1,9,5,3,1,79,Doubtful,Fitness check needed,0,42,68
+Niclas Fullkrug,Germany,FW,West Ham United,Target striker,33,4,260,6.9,2,0,10,3,2,1,82,Fit,Late box option,0,44,70
+Bart Verbruggen,Netherlands,GK,Brighton,Shot stopper,23,5,450,7.1,0,0,0,0,0,1,88,Fit,Clear starter,1,90,92
+Virgil van Dijk,Netherlands,DF,Liverpool,Defensive leader,34,5,450,7.5,1,0,3,2,8,10,90,Fit,Clear starter,1,90,94
+Matthijs de Ligt,Netherlands,DF,Manchester United,Stopper,26,4,320,6.9,0,0,2,1,8,6,83,Managing load,Minutes monitored,1,64,78
+Denzel Dumfries,Netherlands,DF,Inter Milan,Wingback,29,5,380,7.0,1,2,6,9,9,4,87,Fit,Right-side runner,1,76,86
+Nathan Ake,Netherlands,DF,Manchester City,Left center back,31,5,390,7.2,0,1,2,5,9,7,88,Fit,Stable defender,1,78,87
+Frenkie de Jong,Netherlands,MF,Barcelona,Deep carrier,28,4,290,7.0,0,2,5,11,8,6,80,Doubtful,Fitness check needed,0,63,76
+Tijjani Reijnders,Netherlands,MF,AC Milan,Box-to-box midfielder,27,5,380,7.3,2,1,9,9,11,5,89,Fit,High form starter,1,78,88
+Xavi Simons,Netherlands,MF,RB Leipzig,Advanced creator,22,5,330,7.2,1,4,9,15,5,3,86,Fit,Between-lines creator,1,69,86
+Cody Gakpo,Netherlands,FW,Liverpool,Left forward,26,5,350,7.3,3,2,15,8,3,1,88,Fit,Primary outlet,1,72,88
+Memphis Depay,Netherlands,FW,Corinthians,Central forward,32,4,260,6.9,2,1,11,6,2,1,80,Managing load,Minutes carefully managed,1,48,72
+Donyell Malen,Netherlands,FW,Aston Villa,Wide forward,27,5,310,7.0,2,1,12,6,3,1,84,Fit,Transition runner,1,62,78
+Brian Brobbey,Netherlands,FW,Ajax,Box striker,24,4,240,6.8,2,0,9,3,2,1,83,Fit,Physical option,1,42,68
+Matt Turner,USA,GK,Nottingham Forest,Shot stopper,31,4,360,6.8,0,0,0,0,0,1,80,Managing load,Club rhythm concern,0,68,78
+Antonee Robinson,USA,DF,Fulham,Attacking fullback,28,5,430,7.2,0,2,3,10,11,6,90,Fit,Left-side outlet,1,86,90
+Chris Richards,USA,DF,Crystal Palace,Center back,26,5,400,7.0,0,0,1,2,9,8,87,Fit,Defensive balance,1,80,86
+Tim Ream,USA,DF,Charlotte FC,Ball-playing center back,38,4,310,6.7,0,0,1,3,6,6,78,Managing load,Veteran option,1,60,72
+Sergino Dest,USA,DF,PSV,Attacking right back,25,4,280,6.9,0,2,4,8,7,4,79,Doubtful,Fitness check needed,0,48,70
+Tyler Adams,USA,MF,Bournemouth,Ball winner,27,4,220,6.8,0,0,3,5,13,8,75,Doubtful,Minutes monitored,0,50,72
+Weston McKennie,USA,MF,Juventus,Box-to-box midfielder,27,5,380,7.1,1,2,8,9,12,6,86,Fit,High work rate,1,76,86
+Yunus Musah,USA,MF,AC Milan,Ball carrier,23,5,340,6.9,0,1,5,7,10,5,84,Fit,Press resistance,1,68,80
+Christian Pulisic,USA,FW,AC Milan,Left forward,27,5,380,7.5,3,3,14,10,4,2,89,Fit,Primary outlet,1,78,92
+Tim Weah,USA,FW,Juventus,Right winger,26,5,320,6.9,1,2,9,7,5,2,84,Fit,Vertical runner,1,64,80
+Folarin Balogun,USA,FW,Monaco,Central striker,24,5,330,7.0,3,1,13,4,2,1,86,Fit,Box finisher,1,68,84
+Gio Reyna,USA,MF,Borussia Dortmund,Advanced creator,23,4,260,7.0,1,2,7,9,3,2,78,Managing load,Club minutes concern,0,54,76
+Guillermo Ochoa,Mexico,GK,AVS,Shot stopper,40,4,360,6.8,0,0,0,0,0,1,78,Managing load,Veteran option,0,62,72
+Edson Alvarez,Mexico,MF,West Ham United,Ball winner,28,5,390,7.0,1,0,5,5,18,9,87,Fit,Defensive anchor,1,78,88
+Santiago Gimenez,Mexico,FW,AC Milan,Central striker,25,5,340,7.2,3,1,15,5,2,1,86,Fit,Primary finisher,1,70,86
+Achraf Hakimi,Morocco,DF,Paris Saint-Germain,Attacking right back,27,5,420,7.5,1,3,8,12,10,6,91,Fit,Elite transition outlet,1,84,93
+Sofyan Amrabat,Morocco,MF,Fenerbahce,Ball winner,29,5,380,7.0,0,1,4,6,16,10,86,Fit,Midfield screen,1,76,86
+Youssef En-Nesyri,Morocco,FW,Fenerbahce,Central striker,28,5,350,7.1,3,0,14,4,2,1,87,Fit,Aerial finisher,1,72,84
+Thibaut Courtois,Belgium,GK,Real Madrid,Shot stopper,33,4,360,7.3,0,0,0,0,0,1,83,Managing load,Elite but load managed,1,72,86
+Kevin De Bruyne,Belgium,MF,Napoli,Chance creator,34,4,300,7.4,1,4,9,18,5,3,78,Managing load,Minutes carefully managed,1,58,82
+Jeremy Doku,Belgium,FW,Manchester City,Wide dribbler,23,5,330,7.2,2,3,13,11,4,2,86,Fit,One-v-one threat,1,68,85
+Federico Valverde,Uruguay,MF,Real Madrid,Box-to-box midfielder,27,5,430,7.7,2,2,12,11,14,7,93,Fit,Engine room leader,1,86,95
+Ronald Araujo,Uruguay,DF,Barcelona,Recovery defender,27,4,310,7.0,0,0,2,1,9,7,80,Doubtful,Fitness check needed,0,58,78
+Darwin Nunez,Uruguay,FW,Liverpool,Direct striker,26,5,360,7.1,3,1,18,5,5,1,88,Fit,High-variance runner,1,72,86
+Luis Diaz,Colombia,FW,Liverpool,Left winger,29,5,390,7.6,3,2,17,10,5,2,90,Fit,Primary outlet,1,78,92
+James Rodriguez,Colombia,MF,Leon,Chance creator,34,4,290,7.3,1,4,8,17,4,2,76,Managing load,Creative load managed,1,54,78
+Davinson Sanchez,Colombia,DF,Galatasaray,Center back,29,5,390,7.0,0,0,2,1,9,8,87,Fit,Defensive leader,1,78,84
+Takefusa Kubo,Japan,FW,Real Sociedad,Right winger,24,5,360,7.4,2,3,14,12,4,2,88,Fit,Primary creator,1,74,90
+Kaoru Mitoma,Japan,FW,Brighton,Left winger,28,4,290,7.2,2,2,12,9,3,1,78,Managing load,Return from load management,1,58,80
+Wataru Endo,Japan,MF,Liverpool,Ball winner,33,4,270,6.9,0,1,4,5,14,8,80,Managing load,Veteran minutes managed,0,50,74
+Sadio Mane,Senegal,FW,Al Nassr,Left forward,34,5,350,7.2,3,2,14,8,3,1,84,Fit,Veteran star,1,70,84
+Kalidou Koulibaly,Senegal,DF,Al Hilal,Defensive leader,35,4,320,6.9,0,0,2,1,8,8,80,Managing load,Veteran option,1,62,78
+Nicolas Jackson,Senegal,FW,Chelsea,Central striker,25,5,350,7.1,3,1,15,5,4,1,86,Fit,Pressing striker,1,70,84
+Luka Modric,Croatia,MF,AC Milan,Deep playmaker,40,4,260,7.0,0,2,4,11,5,4,75,Managing load,Legendary rotation leader,0,46,72
+Josko Gvardiol,Croatia,DF,Manchester City,Left center back,24,5,410,7.4,1,1,6,7,9,7,90,Fit,Elite defender,1,82,92
+Mateo Kovacic,Croatia,MF,Manchester City,Ball carrier,32,4,300,7.0,0,1,5,8,8,5,82,Fit,Tempo carrier,1,62,78
+Granit Xhaka,Switzerland,MF,Bayer Leverkusen,Deep playmaker,33,5,410,7.4,1,2,7,12,12,7,89,Fit,Midfield leader,1,82,90
+Manuel Akanji,Switzerland,DF,Manchester City,Center back,30,5,390,7.1,0,0,2,3,8,8,87,Fit,Build-up defender,1,78,86
+Breel Embolo,Switzerland,FW,Monaco,Central striker,29,4,260,6.9,2,0,10,4,2,1,78,Managing load,Fitness watch,0,48,72
+Erling Haaland,Norway,FW,Manchester City,Central striker,25,5,420,8.2,7,1,24,5,2,0,92,Fit,Elite finisher,1,86,97
+Martin Odegaard,Norway,MF,Arsenal,Chance creator,27,5,400,7.8,2,4,12,18,6,3,90,Fit,Primary creator,1,82,94
+Alexander Sorloth,Norway,FW,Atletico Madrid,Target striker,30,5,330,7.1,3,1,14,4,3,1,86,Fit,Second striker option,1,66,82
+Alphonso Davies,Canada,DF,Bayern Munich,Attacking fullback,25,5,390,7.3,1,2,7,10,8,5,87,Fit,Transition weapon,1,78,90
+Jonathan David,Canada,FW,Lille,Central striker,26,5,370,7.4,4,1,16,5,3,1,88,Fit,Primary finisher,1,74,89
+Tajon Buchanan,Canada,FW,Inter Milan,Wide runner,27,4,260,6.8,1,1,8,6,5,2,78,Managing load,Rotation winger,0,48,72
+Moises Caicedo,Ecuador,MF,Chelsea,Ball winner,24,5,410,7.3,0,1,5,7,18,10,90,Fit,Midfield anchor,1,82,91
+Piero Hincapie,Ecuador,DF,Bayer Leverkusen,Left center back,24,5,390,7.1,0,1,3,5,9,8,88,Fit,Defensive leader,1,78,86
+Kendry Paez,Ecuador,MF,Chelsea,Advanced creator,19,4,240,6.9,1,1,7,8,4,2,78,Fit,High-upside creator,0,44,70
+Mat Ryan,Australia,GK,AS Roma,Shot stopper,34,4,360,6.8,0,0,0,0,0,1,80,Fit,Veteran keeper,1,72,78
+Harry Souttar,Australia,DF,Sheffield United,Aerial center back,27,5,400,6.9,1,0,3,1,10,8,84,Fit,Set-piece threat,1,80,82
+Nestory Irankunda,Australia,FW,Bayern Munich,Explosive winger,20,4,190,6.8,1,1,8,4,2,1,76,Fit,Impact prospect,0,34,68
+Son Heung-min,South Korea,FW,Tottenham Hotspur,Left forward,33,5,380,7.6,4,2,17,8,3,1,86,Fit,Primary star,1,76,91
+Kim Min-jae,South Korea,DF,Bayern Munich,Center back,29,5,410,7.2,0,0,2,2,9,9,88,Fit,Defensive leader,1,82,88
+Lee Kang-in,South Korea,MF,Paris Saint-Germain,Advanced creator,25,5,320,7.1,1,3,8,12,5,3,84,Fit,Creative midfielder,1,64,82
+Mohamed Salah,Egypt,FW,Liverpool,Right winger,33,5,390,7.9,5,3,20,11,2,1,88,Fit,Elite creator-scorer,1,78,94
+Omar Marmoush,Egypt,FW,Manchester City,Forward,27,5,340,7.4,3,2,15,8,3,1,86,Fit,Secondary scorer,1,68,86
+Mohamed Elneny,Egypt,MF,Al Jazira,Holding midfielder,33,4,260,6.8,0,1,3,5,10,6,78,Managing load,Veteran rotation,0,48,70
